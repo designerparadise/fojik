@@ -1,0 +1,7 @@
+{
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "description": "A surreal psychedelic 'Bad Trip' simulator featuring glitch aesthetics and an unsettling AI-driven persona.",
+  "name": "App"
+}
